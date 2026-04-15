@@ -1,0 +1,51 @@
+{
+  "He": {
+    "name": "Helium",
+    "category": "monatomic",
+    "molar_mass": 4.003,
+    "degrees_of_freedom": 3,
+    "force_parameter": 0.01
+  },
+  "Ne": {
+    "name": "Neon",
+    "category": "monatomic",
+    "molar_mass": 20.18,
+    "degrees_of_freedom": 3,
+    "force_parameter": 0.015
+  },
+  "Ar": {
+    "name": "Argon",
+    "category": "monatomic",
+    "molar_mass": 39.95,
+    "degrees_of_freedom": 3,
+    "force_parameter": 0.02
+  },
+  "N2": {
+    "name": "Nitrogen",
+    "category": "diatomic",
+    "molar_mass": 28.01,
+    "degrees_of_freedom": 5,
+    "force_parameter": 0.025
+  },
+  "O2": {
+    "name": "Oxygen",
+    "category": "diatomic",
+    "molar_mass": 32.00,
+    "degrees_of_freedom": 5,
+    "force_parameter": 0.025
+  },
+  "CO2": {
+    "name": "Carbon Dioxide",
+    "category": "triatomic",
+    "molar_mass": 44.01,
+    "degrees_of_freedom": 6,
+    "force_parameter": 0.03
+  },
+  "H2O": {
+    "name": "Water Vapor",
+    "category": "triatomic",
+    "molar_mass": 18.01,
+    "degrees_of_freedom": 6,
+    "force_parameter": 0.028
+  }
+}
